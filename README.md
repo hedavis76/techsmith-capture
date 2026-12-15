@@ -75,3 +75,4 @@ Open the recording in the editor, scrub to the frame you want, and use File, Exp
 Techsmith Capture is a screen recording and capture product for Windows. TechSmith and related marks are trademarks of TechSmith Corporation. This page is an independent listing and is not published or endorsed by TechSmith Corporation.
 
 <!-- m:3c989d63fd -->
+
